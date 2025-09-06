@@ -1,0 +1,10 @@
+numpy
+pandas
+wfdb
+scikit-learn
+tensorflow  
+firebase-admin
+protobuf==3.20.3
+flask
+requests
+flask-cors

@@ -1,0 +1,7 @@
+**/__pycache__/**
+tf-env/
+myenv/
+env/
+**/node_modules/**
+*.log
+serviceAccountKey.json
